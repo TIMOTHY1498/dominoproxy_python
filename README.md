@@ -7,3 +7,6 @@ alpha version 0.0.1
 
 # active sample
 https://timothy1498.pythonanywhere.com/pizza-api
+
+# update log
+- added country IDN
