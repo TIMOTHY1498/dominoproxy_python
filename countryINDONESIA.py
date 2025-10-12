@@ -51,3 +51,14 @@ def get_home_api_data(store_code):
 
     response = requests.get('https://api.dominos.co.id/infdominos/api/getHomeApisData', params=params, headers=headers)
     return response
+
+def get_menu2(menu_id):
+    pass
+
+def getListDessert(store_code):
+    params = {
+        'storecode': store_code
+    }
+
+    response = requests.get('https://api.dominos.co.id/infdominos/api/getlistsideanddesserts', params=params, headers=headers)
+    return response
